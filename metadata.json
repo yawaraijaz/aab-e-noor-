@@ -1,0 +1,6 @@
+{
+  "name": "BillCraft - Professional Invoicing & POS Billing",
+  "description": "Create, customize, print, and share professional invoices, retail bills, and thermal POS receipts with multi-currency, item catalog, and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

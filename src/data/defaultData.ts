@@ -1,0 +1,180 @@
+import { BusinessProfile, Customer, LineItem, Bill, CatalogItem } from '../types';
+
+export const DEFAULT_BUSINESS: BusinessProfile = {
+  name: 'Kababjees Bakers & Grill',
+  tagline: 'Fresh Quality & Authentic Taste Everyday',
+  phone: '+92 311 1222727',
+  email: 'info@kababjees.com',
+  address: 'Shop # 14-B, Main Boulevard, Block 4, Clifton',
+  city: 'Karachi, Pakistan',
+  taxNumber: 'STRN: 3277876123456 / NTN: 8923451-2',
+  bankName: 'Meezan Bank Ltd',
+  accountTitle: 'Kababjees Enterprises',
+  accountNumber: 'PK12MEZN00019283746501',
+  jazzcashOrEasypaisa: '0311-1222727',
+};
+
+export const DEFAULT_CUSTOMER: Customer = {
+  id: 'cust-101',
+  name: 'Muhammad Tariq',
+  phone: '0321-9876543',
+  email: 'tariq.m@example.com',
+  address: 'House # 42, Street 8, DHA Phase 6, Karachi',
+};
+
+export const INITIAL_ITEMS: LineItem[] = [
+  {
+    id: 'item-1',
+    name: 'Special Chicken Handi',
+    description: 'Boneless creamy handi made with rich desi butter',
+    quantity: 1,
+    unit: 'Handi',
+    rate: 1850,
+    discount: 0,
+    total: 1850,
+  },
+  {
+    id: 'item-2',
+    name: 'Mutton Seekh Kabab',
+    description: '4 pcs grilled skewers with fresh mint chutney',
+    quantity: 2,
+    unit: 'Plate',
+    rate: 980,
+    discount: 0,
+    total: 1960,
+  },
+  {
+    id: 'item-3',
+    name: 'Garlic Roghani Naan',
+    description: 'Fresh tandoori naan with sesame seeds',
+    quantity: 6,
+    unit: 'Pcs',
+    rate: 60,
+    discount: 0,
+    total: 360,
+  },
+  {
+    id: 'item-4',
+    name: 'Mint Lemonade (Special Pitcher)',
+    description: 'Freshly crushed mint with lemon and black salt',
+    quantity: 1,
+    unit: 'Pitcher',
+    rate: 450,
+    discount: 0,
+    total: 450,
+  },
+];
+
+export const INITIAL_BILL: Bill = {
+  id: 'bill-1001',
+  invoiceNumber: 'INV-2024-001',
+  date: new Date().toISOString().split('T')[0],
+  dueDate: new Date(Date.now() + 7 * 86400000).toISOString().split('T')[0],
+  business: DEFAULT_BUSINESS,
+  customer: DEFAULT_CUSTOMER,
+  items: INITIAL_ITEMS,
+  subtotal: 4620,
+  discountType: 'fixed',
+  discountValue: 200,
+  discountAmount: 200,
+  taxType: 'percent',
+  taxRate: 5,
+  taxAmount: 221,
+  shippingFee: 150,
+  grandTotal: 4791,
+  amountPaid: 4791,
+  balanceDue: 0,
+  paymentStatus: 'paid',
+  paymentMethod: 'cash',
+  notes: 'Thank you for dining with us! We look forward to serving you again.',
+  terms: '1. Food once served or delivered cannot be exchanged or refunded.\n2. Please check your bill details before payment.',
+  currency: 'PKR',
+  template: 'thermal',
+  language: 'roman_ur',
+  createdAt: new Date().toISOString(),
+  updatedAt: new Date().toISOString(),
+};
+
+export const PRESET_CATALOG: CatalogItem[] = [
+  // Restaurant / Food
+  { id: 'c-1', name: 'Chicken Biryani Special', category: 'Food & Dining', unit: 'Plate', rate: 420 },
+  { id: 'c-2', name: 'Chicken Karahi (Half)', category: 'Food & Dining', unit: 'Karahi', rate: 1100 },
+  { id: 'c-3', name: 'Chicken Karahi (Full)', category: 'Food & Dining', unit: 'Karahi', rate: 2100 },
+  { id: 'c-4', name: 'Chicken Handi Special', category: 'Food & Dining', unit: 'Handi', rate: 1850 },
+  { id: 'c-5', name: 'Mutton Seekh Kabab (4 Pcs)', category: 'Food & Dining', unit: 'Plate', rate: 980 },
+  { id: 'c-6', name: 'Reshmi Kabab (4 Pcs)', category: 'Food & Dining', unit: 'Plate', rate: 850 },
+  { id: 'c-7', name: 'Chicken Tikka Boti', category: 'Food & Dining', unit: 'Plate', rate: 650 },
+  { id: 'c-8', name: 'Garlic Roghani Naan', category: 'Food & Dining', unit: 'Pcs', rate: 60 },
+  { id: 'c-9', name: 'Mineral Water (Large 1.5L)', category: 'Beverages', unit: 'Bottle', rate: 140 },
+  { id: 'c-10', name: 'Soft Drink (Can 250ml)', category: 'Beverages', unit: 'Can', rate: 120 },
+  { id: 'c-11', name: 'Mint Lemonade Special', category: 'Beverages', unit: 'Glass', rate: 220 },
+  { id: 'c-12', name: 'Kulfi Falooda Special', category: 'Dessert', unit: 'Cup', rate: 350 },
+
+  // General Store / Retail
+  { id: 'c-20', name: 'Super Basmati Rice (5 KG)', category: 'Grocery', unit: 'Bag', rate: 1850 },
+  { id: 'c-21', name: 'Cooking Oil (5 Litre Tin)', category: 'Grocery', unit: 'Tin', rate: 2650 },
+  { id: 'c-22', name: 'Fine White Flour / Maida (1 KG)', category: 'Grocery', unit: 'KG', rate: 150 },
+  { id: 'c-23', name: 'Premium Black Tea (450g)', category: 'Grocery', unit: 'Pkt', rate: 890 },
+  { id: 'c-24', name: 'Refined Sugar (1 KG)', category: 'Grocery', unit: 'KG', rate: 145 },
+
+  // Services & Freelance
+  { id: 'c-30', name: 'Website Design & Development', category: 'IT Services', unit: 'Project', rate: 45000 },
+  { id: 'c-31', name: 'Logo & Brand Identity Pack', category: 'Design', unit: 'Package', rate: 15000 },
+  { id: 'c-32', name: 'Social Media Management (Monthly)', category: 'Marketing', unit: 'Month', rate: 30000 },
+  { id: 'c-33', name: 'AC Servicing & Master Gas Refill', category: 'Repairs', unit: 'Unit', rate: 3500 },
+];
+
+export const BUSINESS_PRESETS: { label: string; business: BusinessProfile }[] = [
+  {
+    label: 'Kababjees / Restaurant / Cafe',
+    business: DEFAULT_BUSINESS,
+  },
+  {
+    label: 'Kiryana / Super Store',
+    business: {
+      name: 'Al-Madina Super Store',
+      tagline: 'Har Cheez Munasib Qimat Par Dastiyaab',
+      phone: '+92 300 4567890',
+      email: 'contact@almadinastore.pk',
+      address: 'Plot 18, Commercial Market, Satellite Town',
+      city: 'Rawalpindi, Pakistan',
+      taxNumber: 'STRN: 11099882233',
+      bankName: 'Habib Bank Limited (HBL)',
+      accountTitle: 'Al Madina Traders',
+      accountNumber: 'PK09HABB00112233445566',
+      jazzcashOrEasypaisa: '0300-4567890 (JazzCash)',
+    },
+  },
+  {
+    label: 'Electronics & Mobile Care',
+    business: {
+      name: 'Smart Solutions Mobile & Tech',
+      tagline: 'Sales, Repairs & Genuine Accessories',
+      phone: '+92 333 5556677',
+      email: 'support@smarttech.pk',
+      address: 'Shop 22, Hafeez Centre, Gulberg III',
+      city: 'Lahore, Pakistan',
+      taxNumber: 'NTN: 7289190-4',
+      bankName: 'Bank Alfalah',
+      accountTitle: 'Smart Solutions Tech',
+      accountNumber: 'PK45ALFH00998877665544',
+      jazzcashOrEasypaisa: '0333-5556677 (EasyPaisa)',
+    },
+  },
+  {
+    label: 'Digital Agency / Freelancer',
+    business: {
+      name: 'Apex Digital Creative Studio',
+      tagline: 'Web, Mobile & Brand Strategy Solutions',
+      phone: '+92 321 8889900',
+      email: 'hello@apexdigital.co',
+      address: 'Suite 405, Executive Towers, Blue Area',
+      city: 'Islamabad, Pakistan',
+      taxNumber: 'NTN: 9482710-1',
+      bankName: 'Standard Chartered Bank',
+      accountTitle: 'Apex Digital Studio',
+      accountNumber: 'PK50SCBL00001234567890',
+      jazzcashOrEasypaisa: '0321-8889900 (Raast ID)',
+    },
+  },
+];

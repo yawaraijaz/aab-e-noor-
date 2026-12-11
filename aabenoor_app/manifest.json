@@ -1,0 +1,17 @@
+{
+  "name": "Aab-e-Noor Water Billing & Master Ledger",
+  "short_name": "Aab-e-Noor",
+  "description": "19L Mineral Water Delivery Invoicing, Customer Ledger, and Supplier Accounting",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070F1E",
+  "theme_color": "#070F1E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

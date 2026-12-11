@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051329"/>
+      <stop offset="50%" stop-color="#0A254D"/>
+      <stop offset="100%" stop-color="#020914"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#1E3A66" stroke-width="6"/>
+  <!-- Water Drop -->
+  <path d="M256 96 C256 96 144 248 144 328 C144 390 194 432 256 432 C318 432 368 390 368 328 C368 248 256 96 256 96 Z" fill="url(#drop)"/>
+  <ellipse cx="220" cy="280" rx="36" ry="60" transform="rotate(-28 220 280)" fill="#FFFFFF" opacity="0.3"/>
+  <!-- Text Brand -->
+  <text x="256" y="375" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="34" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">AAB-E-NOOR</text>
+</svg>
